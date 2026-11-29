@@ -2,7 +2,7 @@
 
 Чекпоинты моделей: машина edu@45.155.205.98 , директория hw7_ulyanova/artifacts_compression_hw
 
-[Ноутбук с результатами ячеек и выводами](homework_compression_student_run_filled.ipynb)
+[Ноутбук с выполненным кодом и выводами](homework_compression_student_run_filled.ipynb)
 
 ## Краткая сводка
 
